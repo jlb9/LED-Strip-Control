@@ -1,0 +1,22 @@
+# ── LabVIEW runtime / lock files ────────────────────────
+*.lvlps           # project lock state — changes on every open
+*.aliases         # auto-generated path aliases
+*.bak             # auto-backup VIs
+
+# ── Build output ─────────────────────────────────────────
+builds/
+_build/
+*.exe
+*.installer
+
+# ── FPGA compile artifacts ───────────────────────────────
+FPGA Bitfiles/
+*.lvbitx.src
+
+# ── NI Package Manager ───────────────────────────────────
+.vipc
+
+# ── OS clutter ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
